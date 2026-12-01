@@ -1,5 +1,44 @@
 [
   {
+    "aaguid": "0b4f3699-4016-4fa5-8e32-9948e0dce59c",
+    "description": "SafeNet IDPrime CL FIDO2.1 - Desfire EV3C Enterprise Extended",
+    "authenticatorVersion": 1,
+    "protocolFamily": "fido2",
+    "schema": 3,
+    "upv": [
+      {
+        "major": 1,
+        "minor": 1
+      },
+      {
+        "major": 1,
+        "minor": 0
+      }
+    ],
+    "authenticationAlgorithms": [
+      "secp256r1_ecdsa_sha256_raw"
+    ],
+    "publicKeyAlgAndEncodings": [
+      "cose"
+    ],
+    "attestationTypes": [
+      "basic_full"
+    ],
+    "keyProtection": [
+      "hardware",
+      "secure_element"
+    ],
+    "matcherProtection": [
+      "on_chip"
+    ],
+    "cryptoStrength": 128,
+    "attachmentHint": [
+      "external",
+      "wireless",
+      "nfc"
+    ]
+  },
+  {
     "aaguid": "fcb1bcb4-f370-078c-6993-bc24d0ae3fbe",
     "description": "Ledger Nano X FIDO2 Authenticator",
     "authenticatorVersion": 10605,
@@ -154,8 +193,8 @@
       }
     ],
     "authenticationAlgorithms": [
-      "ed25519_eddsa_sha512_raw",
-      "secp256r1_ecdsa_sha256_raw"
+      "secp256r1_ecdsa_sha256_raw",
+      "ed25519_eddsa_sha512_raw"
     ],
     "publicKeyAlgAndEncodings": [
       "cose"
@@ -230,8 +269,8 @@
     ],
     "authenticationAlgorithms": [
       "secp384r1_ecdsa_sha384_raw",
-      "secp256r1_ecdsa_sha256_raw",
-      "ed25519_eddsa_sha512_raw"
+      "ed25519_eddsa_sha512_raw",
+      "secp256r1_ecdsa_sha256_raw"
     ],
     "publicKeyAlgAndEncodings": [
       "cose"
@@ -2313,8 +2352,35 @@
     ]
   },
   {
+    "aaguid": "fdb141b2-5d84-443e-8a35-4698c205a502",
+    "description": "KeePassXC Password Manager",
+    "authenticatorVersion": 1,
+    "protocolFamily": "fido2",
+    "schema": 3,
+    "upv": [],
+    "authenticationAlgorithms": [
+      "secp256r1_ecdsa_sha256_raw",
+      "rsassa_pkcsv15_sha256_raw",
+      "ed25519_eddsa_sha512_raw"
+    ],
+    "publicKeyAlgAndEncodings": [
+      "cose"
+    ],
+    "attestationTypes": [
+      "none"
+    ],
+    "keyProtection": [
+      "software"
+    ],
+    "matcherProtection": [
+      "software"
+    ],
+    "cryptoStrength": null,
+    "attachmentHint": null
+  },
+  {
     "aaguid": "99ed6c29-4573-4847-816d-78ad8f1c75ef",
-    "description": "VeroCard FIDO2 Authenticator",
+    "description": "Keyek FIDO2 Authenticator",
     "authenticatorVersion": 2,
     "protocolFamily": "fido2",
     "schema": 3,
@@ -2576,6 +2642,33 @@
     "attachmentHint": [
       "external",
       "wired"
+    ]
+  },
+  {
+    "aaguid": "eb47c8d0-bd15-4227-b469-8ff90d433045",
+    "description": "PassHulk",
+    "authenticatorVersion": 1,
+    "protocolFamily": "fido2",
+    "schema": 3,
+    "upv": [],
+    "authenticationAlgorithms": [
+      "secp256r1_ecdsa_sha256_raw"
+    ],
+    "publicKeyAlgAndEncodings": [
+      "cose"
+    ],
+    "attestationTypes": [
+      "none"
+    ],
+    "keyProtection": [
+      "software"
+    ],
+    "matcherProtection": [
+      "software"
+    ],
+    "cryptoStrength": 128,
+    "attachmentHint": [
+      "internal"
     ]
   },
   {
@@ -3026,6 +3119,47 @@
     ]
   },
   {
+    "aaguid": "8159a550-8be4-45f7-af80-2e5944f9cb6d",
+    "description": "GoTrust Idem Key mini",
+    "authenticatorVersion": 262145,
+    "protocolFamily": "fido2",
+    "schema": 3,
+    "upv": [
+      {
+        "major": 1,
+        "minor": 0
+      },
+      {
+        "major": 1,
+        "minor": 1
+      }
+    ],
+    "authenticationAlgorithms": [
+      "secp256r1_ecdsa_sha256_raw",
+      "secp384r1_ecdsa_sha384_raw"
+    ],
+    "publicKeyAlgAndEncodings": [
+      "cose"
+    ],
+    "attestationTypes": [
+      "basic_full"
+    ],
+    "keyProtection": [
+      "hardware",
+      "secure_element"
+    ],
+    "matcherProtection": [
+      "on_chip"
+    ],
+    "cryptoStrength": 128,
+    "attachmentHint": [
+      "external",
+      "wired",
+      "wireless",
+      "nfc"
+    ]
+  },
+  {
     "aaguid": "ee041bce-25e5-4cdb-8f86-897fd6418464",
     "description": "Feitian ePass FIDO2-NFC Authenticator",
     "authenticatorVersion": 1,
@@ -3397,6 +3531,31 @@
       "external",
       "wired"
     ]
+  },
+  {
+    "aaguid": "d2717a32-9851-48a8-9961-b264c97a411a",
+    "description": "Fenko Vault: offline-first passkey manager by Fenko Security. ES256 passkeys in a locally encrypted vault with PRF support and encrypted backups. Chrome, Edge, Firefox extension and Android provider.",
+    "authenticatorVersion": 1,
+    "protocolFamily": "fido2",
+    "schema": 3,
+    "upv": [],
+    "authenticationAlgorithms": [
+      "secp256r1_ecdsa_sha256_raw"
+    ],
+    "publicKeyAlgAndEncodings": [
+      "cose"
+    ],
+    "attestationTypes": [
+      "none"
+    ],
+    "keyProtection": [
+      "software"
+    ],
+    "matcherProtection": [
+      "software"
+    ],
+    "cryptoStrength": null,
+    "attachmentHint": null
   },
   {
     "aaguid": "4c0cf95d-2f40-43b5-ba42-4c83a11c04ba",
@@ -4265,6 +4424,46 @@
     "attachmentHint": [
       "external",
       "wired"
+    ]
+  },
+  {
+    "aaguid": "9152406a-de8e-46dd-8685-3875c067e486",
+    "description": "SafeNet eToken Fusion NFC 930C FIDO2.1",
+    "authenticatorVersion": 1,
+    "protocolFamily": "fido2",
+    "schema": 3,
+    "upv": [
+      {
+        "major": 1,
+        "minor": 0
+      },
+      {
+        "major": 1,
+        "minor": 1
+      }
+    ],
+    "authenticationAlgorithms": [
+      "secp256r1_ecdsa_sha256_raw"
+    ],
+    "publicKeyAlgAndEncodings": [
+      "cose"
+    ],
+    "attestationTypes": [
+      "basic_full"
+    ],
+    "keyProtection": [
+      "hardware",
+      "secure_element"
+    ],
+    "matcherProtection": [
+      "on_chip"
+    ],
+    "cryptoStrength": 128,
+    "attachmentHint": [
+      "external",
+      "wired",
+      "wireless",
+      "nfc"
     ]
   },
   {
@@ -5540,7 +5739,7 @@
   },
   {
     "aaguid": "6169eb16-f87a-42d8-978d-e1ac0c3f319f",
-    "description": "GoTrust Idem Card",
+    "description": "IDEMIA Access FIDO Smart Card",
     "authenticatorVersion": 262145,
     "protocolFamily": "fido2",
     "schema": 3,
@@ -5603,6 +5802,44 @@
       "hardware",
       "secure_element",
       "remote_handle"
+    ],
+    "matcherProtection": [
+      "on_chip"
+    ],
+    "cryptoStrength": 128,
+    "attachmentHint": [
+      "external",
+      "wired"
+    ]
+  },
+  {
+    "aaguid": "efa165bc-fa36-4b4d-90e8-f8caeb88602c",
+    "description": "PalmFaith Scout FIDO2 Authenticator",
+    "authenticatorVersion": 65536,
+    "protocolFamily": "fido2",
+    "schema": 3,
+    "upv": [
+      {
+        "major": 1,
+        "minor": 0
+      },
+      {
+        "major": 1,
+        "minor": 1
+      }
+    ],
+    "authenticationAlgorithms": [
+      "secp256r1_ecdsa_sha256_raw",
+      "ed25519_eddsa_sha512_raw"
+    ],
+    "publicKeyAlgAndEncodings": [
+      "cose"
+    ],
+    "attestationTypes": [
+      "basic_full"
+    ],
+    "keyProtection": [
+      "hardware"
     ],
     "matcherProtection": [
       "on_chip"
@@ -10026,6 +10263,31 @@
     ]
   },
   {
+    "aaguid": "0ea242b4-43c4-4a1b-8b17-dd6d0b6baec6",
+    "description": "Keeper Security delivers the leading zero-trust, zero-knowledge identity security platform that unifies credential and privileged access management for humans, machines and AI identities.",
+    "authenticatorVersion": 1,
+    "protocolFamily": "fido2",
+    "schema": 3,
+    "upv": [],
+    "authenticationAlgorithms": [
+      "secp256r1_ecdsa_sha256_raw"
+    ],
+    "publicKeyAlgAndEncodings": [
+      "cose"
+    ],
+    "attestationTypes": [
+      "none"
+    ],
+    "keyProtection": [
+      "software"
+    ],
+    "matcherProtection": [
+      "software"
+    ],
+    "cryptoStrength": null,
+    "attachmentHint": null
+  },
+  {
     "aaguid": "6999180d-630c-442d-b8f7-424b90a43fae",
     "description": "Hyper FIDO Pro (CTAP2.1, CTAP2.0, U2F)",
     "authenticatorVersion": 1,
@@ -10664,7 +10926,7 @@
   {
     "aaguid": "244eb29e-e090-4e49-81fe-1f20f8d3b8f4",
     "description": "CanoKey Canary",
-    "authenticatorVersion": 310,
+    "authenticatorVersion": 312,
     "protocolFamily": "fido2",
     "schema": 3,
     "upv": [
@@ -10851,6 +11113,31 @@
     ]
   },
   {
+    "aaguid": "f3809540-7f14-49c1-a8b3-8f813b225541",
+    "description": "Enpass Password Manager",
+    "authenticatorVersion": 1,
+    "protocolFamily": "fido2",
+    "schema": 3,
+    "upv": [],
+    "authenticationAlgorithms": [
+      "secp256r1_ecdsa_sha256_raw"
+    ],
+    "publicKeyAlgAndEncodings": [
+      "cose"
+    ],
+    "attestationTypes": [
+      "none"
+    ],
+    "keyProtection": [
+      "software"
+    ],
+    "matcherProtection": [
+      "software"
+    ],
+    "cryptoStrength": null,
+    "attachmentHint": null
+  },
+  {
     "aaguid": "dd86a2da-86a0-4cbe-b462-4bd31f57bc6f",
     "description": "YubiKey Bio Series - FIDO Edition",
     "authenticatorVersion": 329474,
@@ -10889,6 +11176,31 @@
       "external",
       "wired"
     ]
+  },
+  {
+    "aaguid": "d53e7a41-8c2f-4b6e-9a07-3c51e2946b1f",
+    "description": "DeepVault Password Manager",
+    "authenticatorVersion": 1,
+    "protocolFamily": "fido2",
+    "schema": 3,
+    "upv": [],
+    "authenticationAlgorithms": [
+      "secp256r1_ecdsa_sha256_raw"
+    ],
+    "publicKeyAlgAndEncodings": [
+      "cose"
+    ],
+    "attestationTypes": [
+      "none"
+    ],
+    "keyProtection": [
+      "software"
+    ],
+    "matcherProtection": [
+      "software"
+    ],
+    "cryptoStrength": null,
+    "attachmentHint": null
   },
   {
     "aaguid": null,
@@ -11137,6 +11449,71 @@
     ]
   },
   {
+    "aaguid": "23485084-2d0d-49e1-9b7d-b1a63cd8c891",
+    "description": "IDEMIA Cosmo FIDO R2 USB-C FIPS E",
+    "authenticatorVersion": 540545791,
+    "protocolFamily": "fido2",
+    "schema": 3,
+    "upv": [
+      {
+        "major": 1,
+        "minor": 1
+      },
+      {
+        "major": 1,
+        "minor": 0
+      }
+    ],
+    "authenticationAlgorithms": [
+      "secp256r1_ecdsa_sha256_raw",
+      "secp521r1_ecdsa_sha512_raw",
+      "secp384r1_ecdsa_sha384_raw"
+    ],
+    "publicKeyAlgAndEncodings": [
+      "cose"
+    ],
+    "attestationTypes": [
+      "basic_full"
+    ],
+    "keyProtection": [
+      "hardware",
+      "secure_element"
+    ],
+    "matcherProtection": [
+      "on_chip"
+    ],
+    "cryptoStrength": 128,
+    "attachmentHint": [
+      "wired",
+      "nfc"
+    ]
+  },
+  {
+    "aaguid": "d350af52-0351-4ba2-acd3-dfeeadc3f764",
+    "description": "Huvisoft pwSafe password manager supporting passwords and passkeys on iOS, iPadOS, and macOS.",
+    "authenticatorVersion": 1,
+    "protocolFamily": "fido2",
+    "schema": 3,
+    "upv": [],
+    "authenticationAlgorithms": [
+      "secp256r1_ecdsa_sha256_raw"
+    ],
+    "publicKeyAlgAndEncodings": [
+      "cose"
+    ],
+    "attestationTypes": [
+      "none"
+    ],
+    "keyProtection": [
+      "software"
+    ],
+    "matcherProtection": [
+      "software"
+    ],
+    "cryptoStrength": null,
+    "attachmentHint": null
+  },
+  {
     "aaguid": "34f5766d-1536-4a24-9033-0e294e510fb0",
     "description": "YubiKey 5 Series with NFC Preview",
     "authenticatorVersion": 329472,
@@ -11279,6 +11656,33 @@
     "attachmentHint": [
       "external"
     ]
+  },
+  {
+    "aaguid": "a3b129e7-c506-4636-93af-f263c305f1dd",
+    "description": "KeltKey for Android, passkeys bound to the phone, with every key kept in its StrongBox security chip or trusted execution environment",
+    "authenticatorVersion": 1,
+    "protocolFamily": "fido2",
+    "schema": 3,
+    "upv": [],
+    "authenticationAlgorithms": [
+      "secp256r1_ecdsa_sha256_raw"
+    ],
+    "publicKeyAlgAndEncodings": [
+      "cose"
+    ],
+    "attestationTypes": [
+      "none"
+    ],
+    "keyProtection": [
+      "hardware",
+      "tee",
+      "secure_element"
+    ],
+    "matcherProtection": [
+      "tee"
+    ],
+    "cryptoStrength": 128,
+    "attachmentHint": null
   },
   {
     "aaguid": null,
@@ -11714,6 +12118,46 @@
     "attachmentHint": [
       "external",
       "wired",
+      "wireless",
+      "nfc"
+    ]
+  },
+  {
+    "aaguid": "c6d7e8f9-a0b1-4c2d-8e3f-4a5b6c7d8e9f",
+    "description": "GoTrust Idem Card",
+    "authenticatorVersion": 262145,
+    "protocolFamily": "fido2",
+    "schema": 3,
+    "upv": [
+      {
+        "major": 1,
+        "minor": 0
+      },
+      {
+        "major": 1,
+        "minor": 1
+      }
+    ],
+    "authenticationAlgorithms": [
+      "secp384r1_ecdsa_sha384_raw",
+      "secp256r1_ecdsa_sha256_raw"
+    ],
+    "publicKeyAlgAndEncodings": [
+      "cose"
+    ],
+    "attestationTypes": [
+      "basic_full"
+    ],
+    "keyProtection": [
+      "hardware",
+      "secure_element"
+    ],
+    "matcherProtection": [
+      "on_chip"
+    ],
+    "cryptoStrength": 128,
+    "attachmentHint": [
+      "external",
       "wireless",
       "nfc"
     ]
@@ -14181,6 +14625,43 @@
     ]
   },
   {
+    "aaguid": "8576631b-d4a0-427f-5773-0ec71c9e0279",
+    "description": "Access FIDO",
+    "authenticatorVersion": 1,
+    "protocolFamily": "fido2",
+    "schema": 3,
+    "upv": [
+      {
+        "major": 1,
+        "minor": 1
+      },
+      {
+        "major": 1,
+        "minor": 0
+      }
+    ],
+    "authenticationAlgorithms": [
+      "secp256r1_ecdsa_sha256_raw"
+    ],
+    "publicKeyAlgAndEncodings": [
+      "cose"
+    ],
+    "attestationTypes": [
+      "basic_surrogate"
+    ],
+    "keyProtection": [
+      "software"
+    ],
+    "matcherProtection": [
+      "software"
+    ],
+    "cryptoStrength": 128,
+    "attachmentHint": [
+      "wireless",
+      "bluetooth"
+    ]
+  },
+  {
     "aaguid": null,
     "description": "Enterprise Security Key Series with NFC (Consumer Profile)",
     "authenticatorVersion": 329728,
@@ -15473,6 +15954,31 @@
     ]
   },
   {
+    "aaguid": "9f8a3b2c-1d4e-4f6a-8b0c-2e1d3c4b5a69",
+    "description": "U2 Secured Authenticator, a passkey provider on iOS and Android that also holds two-factor codes and push approvals",
+    "authenticatorVersion": 1,
+    "protocolFamily": "fido2",
+    "schema": 3,
+    "upv": [],
+    "authenticationAlgorithms": [
+      "secp256r1_ecdsa_sha256_raw"
+    ],
+    "publicKeyAlgAndEncodings": [
+      "cose"
+    ],
+    "attestationTypes": [
+      "none"
+    ],
+    "keyProtection": [
+      "software"
+    ],
+    "matcherProtection": [
+      "software"
+    ],
+    "cryptoStrength": null,
+    "attachmentHint": null
+  },
+  {
     "aaguid": null,
     "description": "Egis U2F BLE Authenticator",
     "authenticatorVersion": 2,
@@ -15930,6 +16436,31 @@
       "wired",
       "nfc"
     ]
+  },
+  {
+    "aaguid": "93fea28e-9b08-41d0-b663-20c36b008e70",
+    "description": "Share Credentials team password manager supporting passkeys and passwords, with passkeys offered through its Chrome extension on Windows, macOS and Linux",
+    "authenticatorVersion": 1,
+    "protocolFamily": "fido2",
+    "schema": 3,
+    "upv": [],
+    "authenticationAlgorithms": [
+      "secp256r1_ecdsa_sha256_raw"
+    ],
+    "publicKeyAlgAndEncodings": [
+      "cose"
+    ],
+    "attestationTypes": [
+      "none"
+    ],
+    "keyProtection": [
+      "software"
+    ],
+    "matcherProtection": [
+      "software"
+    ],
+    "cryptoStrength": null,
+    "attachmentHint": null
   },
   {
     "aaguid": "53334693-4b3f-4198-8857-53772de2ab65",
@@ -16567,6 +17098,32 @@
     ]
   },
   {
+    "aaguid": "f1d0badc-0def-4f1d-8bad-c0def1d0badc",
+    "description": "Android passkey provider and FIDO2 security key",
+    "authenticatorVersion": 1,
+    "protocolFamily": "fido2",
+    "schema": 3,
+    "upv": [],
+    "authenticationAlgorithms": [
+      "secp256r1_ecdsa_sha256_raw"
+    ],
+    "publicKeyAlgAndEncodings": [
+      "cose"
+    ],
+    "attestationTypes": [
+      "basic_surrogate"
+    ],
+    "keyProtection": [
+      "hardware",
+      "tee"
+    ],
+    "matcherProtection": [
+      "tee"
+    ],
+    "cryptoStrength": null,
+    "attachmentHint": null
+  },
+  {
     "aaguid": null,
     "description": "ImproveID Authenticator",
     "authenticatorVersion": 45,
@@ -16639,6 +17196,33 @@
       "network",
       "wifi_direct"
     ]
+  },
+  {
+    "aaguid": "9addb28c-b46f-4402-808f-019651441ff3",
+    "description": "KeePassPasskey: Passkey provider for Windows that stores passkeys in KeePass databases",
+    "authenticatorVersion": 1,
+    "protocolFamily": "fido2",
+    "schema": 3,
+    "upv": [],
+    "authenticationAlgorithms": [
+      "ed25519_eddsa_sha512_raw",
+      "secp256r1_ecdsa_sha256_raw",
+      "rsassa_pkcsv15_sha256_raw"
+    ],
+    "publicKeyAlgAndEncodings": [
+      "cose"
+    ],
+    "attestationTypes": [
+      "none"
+    ],
+    "keyProtection": [
+      "software"
+    ],
+    "matcherProtection": [
+      "software"
+    ],
+    "cryptoStrength": null,
+    "attachmentHint": null
   },
   {
     "aaguid": null,
@@ -16786,6 +17370,45 @@
     "attachmentHint": [
       "external",
       "wired"
+    ]
+  },
+  {
+    "aaguid": "bdf4ac2c-13a2-4a08-bc3b-8a511c99ac96",
+    "description": "SafeNet IDPrime CL FIDO2.1 - Desfire EV3C",
+    "authenticatorVersion": 1,
+    "protocolFamily": "fido2",
+    "schema": 3,
+    "upv": [
+      {
+        "major": 1,
+        "minor": 1
+      },
+      {
+        "major": 1,
+        "minor": 0
+      }
+    ],
+    "authenticationAlgorithms": [
+      "secp256r1_ecdsa_sha256_raw"
+    ],
+    "publicKeyAlgAndEncodings": [
+      "cose"
+    ],
+    "attestationTypes": [
+      "basic_full"
+    ],
+    "keyProtection": [
+      "hardware",
+      "secure_element"
+    ],
+    "matcherProtection": [
+      "on_chip"
+    ],
+    "cryptoStrength": 128,
+    "attachmentHint": [
+      "external",
+      "wireless",
+      "nfc"
     ]
   },
   {
@@ -17159,6 +17782,31 @@
     "attachmentHint": [
       "nfc"
     ]
+  },
+  {
+    "aaguid": "d548826e-79b4-db40-a3d8-11116f7e8349",
+    "description": "Bitwarden Password Manager",
+    "authenticatorVersion": 1,
+    "protocolFamily": "fido2",
+    "schema": 3,
+    "upv": [],
+    "authenticationAlgorithms": [
+      "secp256r1_ecdsa_sha256_raw"
+    ],
+    "publicKeyAlgAndEncodings": [
+      "cose"
+    ],
+    "attestationTypes": [
+      "none"
+    ],
+    "keyProtection": [
+      "software"
+    ],
+    "matcherProtection": [
+      "software"
+    ],
+    "cryptoStrength": null,
+    "attachmentHint": null
   },
   {
     "aaguid": null,
@@ -18031,6 +18679,32 @@
     ]
   },
   {
+    "aaguid": "c4ed941c-86d3-4532-a6a9-bc42b80d5c38",
+    "description": "Authn8 shares passkeys, 2FA codes and passwords across a team. Passkey private keys are encrypted on the Authn8 servers and used through the Authn8 extension for Chrome and Edge on desktop.",
+    "authenticatorVersion": 1,
+    "protocolFamily": "fido2",
+    "schema": 3,
+    "upv": [],
+    "authenticationAlgorithms": [
+      "rsassa_pkcsv15_sha256_raw",
+      "secp256r1_ecdsa_sha256_raw"
+    ],
+    "publicKeyAlgAndEncodings": [
+      "cose"
+    ],
+    "attestationTypes": [
+      "none"
+    ],
+    "keyProtection": [
+      "software"
+    ],
+    "matcherProtection": [
+      "software"
+    ],
+    "cryptoStrength": null,
+    "attachmentHint": null
+  },
+  {
     "aaguid": "5d629218-d3a5-11ed-afa1-0242ac120002",
     "description": "Swissbit iShield Key Pro",
     "authenticatorVersion": 1,
@@ -18233,6 +18907,31 @@
     "attachmentHint": [
       "internal"
     ]
+  },
+  {
+    "aaguid": "891494da-2c90-4d31-a9cd-4eab0aed1309",
+    "description": "Sesame password manager supporting passkeys and passwords on iPhone, iPad, and Mac",
+    "authenticatorVersion": 1,
+    "protocolFamily": "fido2",
+    "schema": 3,
+    "upv": [],
+    "authenticationAlgorithms": [
+      "secp256r1_ecdsa_sha256_der"
+    ],
+    "publicKeyAlgAndEncodings": [
+      "cose"
+    ],
+    "attestationTypes": [
+      "none"
+    ],
+    "keyProtection": [
+      "software"
+    ],
+    "matcherProtection": [
+      "software"
+    ],
+    "cryptoStrength": null,
+    "attachmentHint": null
   },
   {
     "aaguid": null,

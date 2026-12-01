@@ -52,6 +52,10 @@
     "Name": "Nymi FIDO2 Authenticator"
   },
   {
+    "AAGuid": "0b4f3699-4016-4fa5-8e32-9948e0dce59c",
+    "Name": "SafeNet IDPrime CL FIDO2.1 - Desfire EV3C Enterprise Extended"
+  },
+  {
     "AAGuid": "0b8b05a4-ebd4-4b0b-8f5f-33d7b6e606ab",
     "Name": "HID Crescendo 4000"
   },
@@ -625,7 +629,7 @@
   },
   {
     "AAGuid": "6169eb16-f87a-42d8-978d-e1ac0c3f319f",
-    "Name": "GoTrust Idem Card"
+    "Name": "IDEMIA Access FIDO Smart Card"
   },
   {
     "AAGuid": "62e54e98-c209-4df3-b692-de71bb6a8528",
@@ -828,6 +832,10 @@
     "Name": "SECORA ID V2 by Infineon Enterprise Edition"
   },
   {
+    "AAGuid": "8159a550-8be4-45f7-af80-2e5944f9cb6d",
+    "Name": "GoTrust Idem Key mini"
+  },
+  {
     "AAGuid": "817cdab8-0d51-4de1-a821-e25b88519cf3",
     "Name": "Swissbit iShield Key 2 FIPS"
   },
@@ -850,6 +858,10 @@
   {
     "AAGuid": "85203421-48f9-4355-9bc8-8a53846e5083",
     "Name": "YubiKey 5 FIPS Series with Lightning"
+  },
+  {
+    "AAGuid": "8576631b-d4a0-427f-5773-0ec71c9e0279",
+    "Name": "Access FIDO"
   },
   {
     "AAGuid": "8681a073-5f50-4d52-bce4-e21658d207b3",
@@ -944,6 +956,10 @@
     "Name": "SI0X FIDO CL WRIST v1.0"
   },
   {
+    "AAGuid": "9152406a-de8e-46dd-8685-3875c067e486",
+    "Name": "SafeNet eToken Fusion NFC 930C FIDO2.1"
+  },
+  {
     "AAGuid": "91ad6b93-264b-4987-8737-3a690cad6917",
     "Name": "Token Ring FIDO2 Authenticator"
   },
@@ -1001,7 +1017,7 @@
   },
   {
     "AAGuid": "99ed6c29-4573-4847-816d-78ad8f1c75ef",
-    "Name": "VeroCard FIDO2 Authenticator"
+    "Name": "Keyek FIDO2 Authenticator"
   },
   {
     "AAGuid": "9a272558-5cfa-4424-be37-65509677b77d",
@@ -1098,6 +1114,10 @@
   {
     "AAGuid": "a4e9fc6d-4cbe-4758-b8ba-37598bb5bbaa",
     "Name": "Security Key NFC by Yubico"
+  },
+  {
+    "AAGuid": "a63ac290-c20f-4048-8e84-f1565222be28",
+    "Name": "Codebook Password Manager FIDO2 passkey authenticator. https://www.zetetic.net/codebook/ User verification is performed by Codebook; P-256/ES256 WebAuthn operations."
   },
   {
     "AAGuid": "a6c5f5d8-2ad0-48b6-8257-e502c8970931",
@@ -1252,6 +1272,10 @@
     "Name": "OCTATCO EzQuant FIDO2 AUTHENTICATOR"
   },
   {
+    "AAGuid": "bdf4ac2c-13a2-4a08-bc3b-8a511c99ac96",
+    "Name": "SafeNet IDPrime CL FIDO2.1 - Desfire EV3C"
+  },
+  {
     "AAGuid": "be727034-574a-f799-5c76-0929e0430973",
     "Name": "Crayonic KeyVault K1 (USB-NFC-BLE FIDO2 Authenticator)"
   },
@@ -1306,6 +1330,10 @@
   {
     "AAGuid": "c62100de-759b-4bf8-b22b-63b3e3a80401",
     "Name": "Token Ring 3 FIDO2 Authenticator"
+  },
+  {
+    "AAGuid": "c6d7e8f9-a0b1-4c2d-8e3f-4a5b6c7d8e9f",
+    "Name": "GoTrust Idem Card"
   },
   {
     "AAGuid": "c80dbd9a-533f-4a17-b941-1a2f1c7cedff",
@@ -1390,6 +1418,10 @@
   {
     "AAGuid": "d49b2120-b865-4191-8cea-be84a52b0485",
     "Name": "Heimlane Vault"
+  },
+  {
+    "AAGuid": "d53e7a41-8c2f-4b6e-9a07-3c51e2946b1f",
+    "Name": "DeepVault Password Manager"
   },
   {
     "AAGuid": "d548826e-79b4-db40-a3d8-11116f7e8349",
@@ -1520,6 +1552,10 @@
     "Name": "ellipticSecure MIRkey USB Authenticator"
   },
   {
+    "AAGuid": "eb47c8d0-bd15-4227-b469-8ff90d433045",
+    "Name": "PassHulk"
+  },
+  {
     "AAGuid": "eb7ef748-cbe0-4b40-b8f6-07bd2d592d35",
     "Name": "YubiKey 5 CCN Series with NFC (Consumer Profile)"
   },
@@ -1542,6 +1578,10 @@
   {
     "AAGuid": "ee882879-721c-4913-9775-3dfcce97072a",
     "Name": "YubiKey 5 Series"
+  },
+  {
+    "AAGuid": "efa165bc-fa36-4b4d-90e8-f8caeb88602c",
+    "Name": "PalmFaith Scout FIDO2 Authenticator"
   },
   {
     "AAGuid": "efb96b10-a9ee-4b6c-a4a9-d32125ccd4a4",
