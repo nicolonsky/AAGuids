@@ -200,6 +200,10 @@
     "Name": "Clife Key 2 NFC"
   },
   {
+    "AAGuid": "23485084-2d0d-49e1-9b7d-b1a63cd8c891",
+    "Name": "IDEMIA Cosmo FIDO R2 USB-C FIPS E"
+  },
+  {
     "AAGuid": "234cd403-35a2-4cc2-8015-77ea280c77f5",
     "Name": "Feitian ePass FIDO2-NFC Series (CTAP2.1, CTAP2.0, U2F)"
   },
@@ -1106,6 +1110,10 @@
   {
     "AAGuid": "a3975549-b191-fd67-b8fb-017e2917fdb3",
     "Name": "Excelsecu eSecu FIDO2 NFC Security Key"
+  },
+  {
+    "AAGuid": "a3b129e7-c506-4636-93af-f263c305f1dd",
+    "Name": "KeltKey for Android, passkeys bound to the phone, with every key kept in its StrongBox security chip or trusted execution environment"
   },
   {
     "AAGuid": "a4a2d88e-9796-4356-9164-e2a5a8bd019c",
