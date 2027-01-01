@@ -152,6 +152,10 @@
     "Name": "YubiKey 5 Series with NFC (Enterprise Profile)"
   },
   {
+    "AAGuid": "1b9a550e-7c3d-4f21-8a6b-2d91e405c37f",
+    "Name": "1B Pass"
+  },
+  {
     "AAGuid": "1c086528-58d5-f211-823c-356786e36140",
     "Name": "Atos CardOS FIDO2"
   },
@@ -230,6 +234,10 @@
   {
     "AAGuid": "2588ae83-5a3b-4536-b8de-5e540200d191",
     "Name": "Dapple Authenticator from Dapple Security Inc."
+  },
+  {
+    "AAGuid": "259d813c-53b2-412d-b159-2d95afd343ec",
+    "Name": "MARX TOKEY 3 FIDO Security Key - FIDO2 Certified Authenticator"
   },
   {
     "AAGuid": "260e3021-482d-442d-838c-7edfbe153b7e",
@@ -464,6 +472,10 @@
     "Name": "IIST FIDO2 Authenticator"
   },
   {
+    "AAGuid": "4b8f3c21-9d6e-4a75-b1f2-8c05e7a94d63",
+    "Name": "Idira Identity provider"
+  },
+  {
     "AAGuid": "4c0cf95d-2f40-43b5-ba42-4c83a11c04ba",
     "Name": "Feitian BioPass FIDO2 Pro Authenticator"
   },
@@ -580,6 +592,10 @@
     "Name": "RSA Authenticator 4 for Android"
   },
   {
+    "AAGuid": "5a76e4b2-7c1f-4d3e-9b9a-8e2f5c1d6a30",
+    "Name": "Password Bunny password manager with synced passkeys, passwords, and authenticator codes on iOS, macOS, Android, and a Chromium browser extension"
+  },
+  {
     "AAGuid": "5b0e46ba-db02-44ac-b979-ca9b84f5e335",
     "Name": "YubiKey 5 FIPS Series with Lightning Preview"
   },
@@ -669,7 +685,7 @@
   },
   {
     "AAGuid": "69700f79-d1fb-472e-bd9b-a3a3b9a9eda0",
-    "Name": "Pone Biometrics OFFPAD Authenticator"
+    "Name": "OFFPAD+"
   },
   {
     "AAGuid": "69840def-9dcf-4632-bf87-6ac2e451b4f5",
@@ -802,6 +818,10 @@
   {
     "AAGuid": "7a53c643-9dec-4219-b3a4-f9d24aca4e12",
     "Name": "G+D StarKey FIDO2-NFC"
+  },
+  {
+    "AAGuid": "7a6110ff-b100-9d71-b547-3d2ff1b0ae73",
+    "Name": "Taglio CTAP2.1 Enterprise Smartcard Bio PD71"
   },
   {
     "AAGuid": "7b96457d-e3cd-432b-9ceb-c9fdd7ef7432",
@@ -966,6 +986,10 @@
   {
     "AAGuid": "91ad6b93-264b-4987-8737-3a690cad6917",
     "Name": "Token Ring FIDO2 Authenticator"
+  },
+  {
+    "AAGuid": "92d6c4cf-32de-4a16-840d-32b6d151140e",
+    "Name": "EasyFire Vault"
   },
   {
     "AAGuid": "930b0c03-ef46-4ac4-935c-538dccd1fcdb",
@@ -1141,7 +1165,7 @@
   },
   {
     "AAGuid": "ab32f0c6-2239-afbb-c470-d2ef4e254db6",
-    "Name": "TEST (DUMMY RECORD)"
+    "Name": "Legacy devices (Not in production)"
   },
   {
     "AAGuid": "ab32f0c6-2239-afbb-c470-d2ef4e254db7",
@@ -1340,6 +1364,10 @@
     "Name": "Token Ring 3 FIDO2 Authenticator"
   },
   {
+    "AAGuid": "c6249300-12f3-6298-36c6-b7398671e3b7",
+    "Name": "StarSign FIDO Card 2.3"
+  },
+  {
     "AAGuid": "c6d7e8f9-a0b1-4c2d-8e3f-4a5b6c7d8e9f",
     "Name": "GoTrust Idem Card"
   },
@@ -1484,6 +1512,10 @@
     "Name": "YubiKey Bio Multi-protocol Edition (Enterprise Profile)"
   },
   {
+    "AAGuid": "dc76bf7a-aecb-4a62-8079-13ae0a1e51e0",
+    "Name": "BlindPass end-to-end encrypted vault for passwords, passkeys and developer secrets; passkeys sync through the vault in the BlindPass browser extension for Chrome and Firefox"
+  },
+  {
     "AAGuid": "dd4ec289-e01d-41c9-bb89-70fa845d4bf2",
     "Name": "iCloud Keychain (Managed)"
   },
@@ -1602,6 +1634,10 @@
   {
     "AAGuid": "f2145e86-211e-4931-b874-e22bba7d01cc",
     "Name": "ID-One Key"
+  },
+  {
+    "AAGuid": "f292cc91-22a8-a7fc-a224-fbf6db11c7c4",
+    "Name": "IDEX CTAP2.1 Biometric PD71"
   },
   {
     "AAGuid": "f3809540-7f14-49c1-a8b3-8f813b225541",
